@@ -83,8 +83,8 @@ Traditional weather apps often lack visual appeal and user engagement. CHECKiT a
 - **Local Storage** - Persistent search history
 
 ### Live Demo
-- **Frontend**: [link 1](https://dn-checkit.vercel.app/)
-                [link 2](https://dncheckit.netlify.app/)
+- **CHECKiT**: [link 1](https://dn-checkit.vercel.app/)
+               [link 2](https://dncheckit.netlify.app/)
 
 ## Screenshots & Demo
 ![LIGHT MODE](<images/Screenshot 2025-10-14 151744.png>)
