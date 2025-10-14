@@ -87,10 +87,9 @@ Traditional weather apps often lack visual appeal and user engagement. CHECKiT a
                 [link 2](https://dncheckit.netlify.app/)
 
 ## Screenshots & Demo
-![LIGHT MODE](<Screenshot 2025-10-14 151744.png>)
-![RESULT](<Screenshot 2025-10-14 151808.png>)
-![DARK MODE](<Screenshot 2025-10-14 151831.png>)
-
+![LIGHT MODE](<images/Screenshot 2025-10-14 151744.png>)
+![RESULT](<images/Screenshot 2025-10-14 151808.png>)
+![DARK MODE](<images/Screenshot 2025-10-14 151831.png>)
 
 ## Usage Instructions
 
