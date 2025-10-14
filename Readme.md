@@ -87,7 +87,7 @@ Traditional weather apps often lack visual appeal and user engagement. CHECKiT a
                [link 2](https://dncheckit.netlify.app/)
 
 ### DEPLOYMENTS:
-- **FRONTEND** :[VERCEL](https://dn-checkit.vercel.app/)
+- **FRONTEND** : [VERCEL](https://dn-checkit.vercel.app/)
 - **BACKEND** : [RENDER](https://checkit-backend-tz0i.onrender.com)
 
 ## Screenshots & Demo
@@ -137,10 +137,10 @@ Traditional weather apps often lack visual appeal and user engagement. CHECKiT a
    - Verify font imports
 
 ### Browser Support
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
+- Chrome 
+- Firefox 
+- Safari 
+- Edge 
 
 
 **Built with ❤️ and lots of ☕**
