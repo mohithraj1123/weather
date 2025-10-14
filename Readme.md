@@ -140,6 +140,6 @@ Traditional weather apps often lack visual appeal and user engagement. CHECKiT a
 - Edge 90+
 
 
-**Built with ❤️ and lots of ☕.**
+**Built with ❤️ and lots of ☕**
 
 *"Weather shouldn't just be data - it should be an experience"* 
